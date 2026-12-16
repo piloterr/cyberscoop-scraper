@@ -15,8 +15,8 @@ Use it for media monitoring, news aggregation, sentiment analysis, market intell
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [CyberScoop Article API](#cyberscoop-article-api) | `/v2/cyberscoop/article` | 1 | Read one CyberScoop story |
-| [CyberScoop Search API](#cyberscoop-search-api) | `/v2/cyberscoop/search` | 1 | List CyberScoop stories from the front page or a keyword. |
+| [CyberScoop Article API](#cyberscoop-article-api) | `/v2/cyberscoop/article` | 100 | Read one CyberScoop story |
+| [CyberScoop Search API](#cyberscoop-search-api) | `/v2/cyberscoop/search` | 100 | List CyberScoop stories from the front page or a keyword. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one CyberScoop story: headline, byline, timestamps, and paragraphs.
 
-`GET | POST https://api.piloterr.com/v2/cyberscoop/article` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/cyberscoop/article` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -148,7 +148,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List CyberScoop stories from the front page or a keyword.
 
-`GET | POST https://api.piloterr.com/v2/cyberscoop/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/cyberscoop/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -299,7 +299,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/cyberscoop/article` **1**, `/v2/cyberscoop/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/cyberscoop/article` **100**, `/v2/cyberscoop/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the CyberScoop API return?
 
