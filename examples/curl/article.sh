@@ -5,4 +5,4 @@ set -euo pipefail
 
 curl -sS --fail-with-body -G "https://api.piloterr.com/v2/cyberscoop/article" \
   -H "x-api-key: ${PILOTERR_API_KEY}" \
-  --data-urlencode query=https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/
+  --data-urlencode query=https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/

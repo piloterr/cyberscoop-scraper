@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node article.mjs
 
 const params = new URLSearchParams({
-  "query": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
+  "query": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/cyberscoop/article?${params}`, {

@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php article.php
 
 $params = http_build_query([
-    'query' => 'https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/',
+    'query' => 'https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/cyberscoop/article?' . $params);

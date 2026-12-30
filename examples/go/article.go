@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/")
+	params.Set("query", "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/cyberscoop/article?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

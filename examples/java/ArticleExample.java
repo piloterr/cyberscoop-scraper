@@ -14,7 +14,7 @@ public class ArticleExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/");
+        String query = "query=" + enc("https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/cyberscoop/article?" + query))
